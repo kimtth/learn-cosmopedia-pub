@@ -2,6 +2,8 @@
 
 Cosmopedia combines four encyclopedias: Britannica Concise, Columbia, MyPedia, and JoongAng. It uses Wikipedia to cover selected developments since those editions were published. Because of copyright, the original text of the four works is used only to select headwords. All article text is rewritten, and new and updated information is added through revisions. The Common and Local modules draw on English, Japanese, and Korean sources.
 
+> “Maybe read through the condensed version of the Encyclopedia Britannica. I'd recommend that. You can always skip subjects ... just jump to the next one.” — **Elon Musk**, [Lex Fridman Podcast #252](https://www.youtube.com/watch?v=DxREm3s1scA)
+
 Read the [Preface](./preface.md) for the project's aims and editorial approach.
 
 - Common: topics that matter in many countries. Example: a world-famous person that both Britannica and Columbia describe.
@@ -14,8 +16,8 @@ From left to right: the cover, a Common page in English, a Korean page, and a Ja
 
 **At a glance**
 
-- 112,729 articles in four modules.
-- Two editions: the **Original** edition (4,118 pages) keeps each module in its own language, and the **Korean** edition (3,748 pages) translates the Common, American, and Japanese modules into Korean.
+- 112,879 articles in four modules.
+- Two editions: the **Original** edition (4,123 pages) keeps each module in its own language, and the **Korean** edition (3,754 pages) translates the Common, American, and Japanese modules into Korean.
 - Pages are 241.4 × 312.4 mm with three columns. Each module has its own index of headwords and lookup names after its text.
 
 ## Why these four works
@@ -80,13 +82,13 @@ Each module has its own body and its own index of headwords and aliases. Only th
 
 | Module | What it holds | Entries | New<br>Updated | Words (Original)<br>(Korean) | Pages (Original)<br>(Korean) |
 |--------|---------------|--------:|--------------:|----------------------------------:|----------------------------------:|
-| Common | Topics of worldwide interest<br>English | 70,960 | 542<br>21,566 | 6,686,874<br>4,347,122 | 2,867<br>2,516 |
-| Japanese | Topics about Japan<br>Japanese | 18,245 | 91<br>5,360 | 1,756,870<br>979,559 | 548<br>553 |
-| Korean | Topics about Korea<br>Korean | 17,119 | 107<br>3,225 | 739,056<br>739,056 | 409<br>409 |
-| American | Topics about the United States<br>English | 6,405 | 93<br>1,834 | 671,866<br>461,392 | 290<br>266 |
-| **Total per edition** | | **112,729** | **833<br>31,985** | **9,854,666<br>6,527,129** | **4,118<br>3,748** |
+| Common | Topics of worldwide interest<br>English | 71,064 | 646<br>21,866 | 6,693,228<br>4,350,744 | 2,870<br>2,520 |
+| Japanese | Topics about Japan<br>Japanese | 18,263 | 109<br>5,360 | 1,758,848<br>980,380 | 549<br>553 |
+| Korean | Topics about Korea<br>Korean | 17,145 | 133<br>3,226 | 739,905<br>739,905 | 410<br>410 |
+| American | Topics about the United States<br>English | 6,407 | 95<br>1,893 | 671,950<br>461,443 | 290<br>267 |
+| **Total per edition** | | **112,879** | **983<br>32,345** | **9,863,931<br>6,532,472** | **4,123<br>3,754** |
 
-**New** and **Updated** are cumulative counts for the current edition, measured against the original render inputs. **New** counts entries added since those inputs. **Updated** counts original entries that remain in the edition and differ in either language. Each article ID counts once in its current module, and the two counts do not overlap.
+**Words** are estimates: the November 28 counts scaled by the growth of each module’s article text (words separated by spaces; characters for Japanese). **New** and **Updated** are cumulative counts for the current edition, measured against the original render inputs. **New** counts entries added since those inputs. **Updated** counts original entries that remain in the edition and differ in either language. Each article ID counts once in its current module, and the two counts do not overlap.
 
 ## Updates since the source years
 

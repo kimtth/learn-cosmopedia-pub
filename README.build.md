@@ -72,10 +72,11 @@ Each concept got a new article, written in the language of its module from all o
 
 ## 5. Review and correction
 
-- 25,193 rewritten or merged entries were compared with the sources, and 1,978 errors were fixed.
-- 750 merge pairs were checked again. 71 of them were split back into separate articles.
-- Entries that shared one headword were resolved: merged when they described one subject, and given distinguishing headwords otherwise.
-- Britannica page-boundary errors, person headwords, and Korean spellings of foreign names were corrected.
+- Rewritten and merged articles were compared with their sources, and errors were fixed.
+- Merges were checked again, starting with those whose sources disagree, for example on a person's birth year, given name or country. When a merge had joined different subjects, each source went back to the article on its own subject. A subject that had a source but no article got a new article written from that source.
+- Entries that shared one headword were merged when they described one subject, and given distinguishing headwords otherwise.
+- Headwords and Korean spellings of foreign names were checked against the naming rules and corrected.
+- Extraction errors, such as text split at page boundaries, were corrected.
 
 ## 6. Updating facts since the source years
 
@@ -83,7 +84,7 @@ The four works end around 1995–2006. These steps brought selected facts up to 
 
 - **Sources.** Offline Wikipedia snapshots from 2026 came first. Official statistics, laws, and organization records were used when Wikipedia was not enough.
 - **Wikipedia additions.** Wikipedia supplied 578 new articles on important later subjects and 1,023 passages across 1,021 existing articles. Wikipedia was used as a source of facts only: its text is rewritten in new wording, not copied. Cosmopedia calls these W additions and marks the affected articles with `w`. The edition also has 796 body replacements and six article merges.
-- **Yearbook review.** A **yearbook** is a year-by-year record of world events. One was written for each year from 1995 to 2025, using Wikipedia and official records. Topics from the yearbooks were compared with existing articles. Only subjects with lasting importance and good evidence were kept, which gave 59 new articles and 28 expanded ones.
+- **Yearbook review.** A **yearbook** is a year-by-year record of world events. One was written for each year from 1995 to 2025, using Wikipedia and official records. Topics from the yearbooks, and a checklist of office holders, parties and award ceremonies for the same years, were compared with existing articles. Only subjects with lasting importance and good evidence were kept, which gave 147 new articles and 34 expanded ones.
 - **People and offices.** New deaths, changes of office holders, and prize winner lists up to 2026 were added.
 - **Organizations.** 50 company and institution entries were updated for renames, mergers, and closures. Each keeps its ID, and the old name points to the new headword.
 - **Places.** Population figures and Japanese municipal mergers were updated. Each figure states its reference year.
