@@ -4,11 +4,11 @@ Cosmopedia combines four encyclopedias: Britannica Concise, Columbia, MyPedia, a
 
 > “Maybe read through the condensed version of the Encyclopedia Britannica. I'd recommend that. You can always skip subjects ... just jump to the next one.” — **Elon Musk**, [Lex Fridman Podcast #252](https://www.youtube.com/watch?v=DxREm3s1scA)
 
-Read the [Preface](./preface.md) for the project's aims and editorial approach.
+See the [Preface](docs/preface.md), [Copyright](docs/copyright.md) guide, and [How the book was built](docs/build.md).
 
-- Common: topics that matter in many countries. Example: a world-famous person that both Britannica and Columbia describe.
-- Local: topics that matter mostly in one country. Example: a Korean place that only JoongAng describes.
-- Modular: a module collects only the entries of one region. Example: an American module, a Japanese module, and a Korean module. Each module is a separate part of the whole.
+- **Common**: topics of broad international interest, such as major historical figures covered by both Britannica and Columbia.
+- **Local**: topics centered on one country or region, such as a Korean place covered only in JoongAng.
+- **Modular**: each region (American, Japanese, Korean) is packaged as its own standalone module.
 
 From left to right: the cover, a Common page in English, a Korean page, and a Japanese page. In the Common page, the marks M and J after a headword show which works describe the topic. The Japanese and Korean names follow in brackets.
 
@@ -16,24 +16,25 @@ From left to right: the cover, a Common page in English, a Korean page, and a Ja
 
 **At a glance**
 
-- 112,879 articles in four modules.
-- Two editions: the **Original** edition (4,123 pages) keeps each module in its own language, and the **Korean** edition (3,754 pages) translates the Common, American, and Japanese modules into Korean.
+- 112,879 articles in four modules: `B` 24,566; `C` 44,173; `M` 51,646; `J` 42,210; `w` 9,014; `U` 1,959. Marks overlap.
+- Two editions: the **Original** edition (3,924 pages) keeps each module in its own language, and the **Korean** edition (3,536 pages) translates the Common, American, and Japanese modules into Korean.
+- These page counts refer to the public editions.
 - Pages are 241.4 × 312.4 mm with three columns. Each module has its own index of headwords and lookup names after its text.
 
 ## Why these four works
 
-The goal is a quick look at the whole picture of knowledge. Each work has one job.
+Cosmopedia aims to give readers a concise view of the whole landscape of knowledge, with each source playing a distinct role.
 
-1. **Why a concise book**: general encyclopedias are too wide and too long for a quick check. The internet and generative AI already answer detail questions. **What is still hard is to see the whole picture of fields we do not know. A one-volume encyclopedia does that.**
-1. Longer and more complex articles also make it harder to manage **details** and follow **connections between related facts** across entries.
-1. **Britannica Concise** gives the **Common view**. Britannica has been published in many languages (Japanese, Chinese, Korean, Turkish, Polish, Hungarian, Brazilian Portuguese, Spanish). It also influenced other encyclopedias, which were edited on their own (French, Greek). Britannica Concise is its short one-volume work.
-1. **Columbia** fills in next to Britannica. It is a leading one-volume encyclopedia. Its preface calls it "the handiest one-stop, one-volume" reference. It gives a second **English** and **Western view**.
-1. **MyPedia** and **JoongAng** add **Asia** and **Eastern view**. Britannica and Columbia alone are not sufficient to cover these perspectives.
- - **MyPedia** (Japanese): published by Heibonsha (平凡社). The 1931 Heibonsha Encyclopedia made 百科事典 the standard term meaning “encyclopedia” in Asia. Heibonsha is a leading encyclopedia publisher in Japan. Heibonsha is known for Tōyō Bunko (東洋文庫), a major collection of Asian classics covering the Islamic world, India, China, Korea, and other parts of Asia.
- - **JoongAng** (Korean): published by JoongAng Ilbo, a major Korean newspaper company. It contains about 47,000 headwords and about 6,000 audio-visual materials. It is strong in IT and technology, with entries such as "전기자동차" (electric car), "가상현실" (virtual reality), and "태양전지" (solar cell).
- - Some MyPedia and JoongAng entries go to the **Common** module. Reason: they add an **Eastern view** of global topics.
+1. **Why a concise book**: general encyclopedias are too broad and long for a quick read. The internet and generative AI already answer detailed questions. **What remains hard is getting the big picture of unfamiliar fields. A one-volume encyclopedia does that.**
+1. Longer, more complex articles also make it harder to maintain **details** and trace **connections between related facts** across entries.
+1. **Britannica Concise** provides the **global baseline**. Britannica has been published in many languages (Japanese, Chinese, Korean, Turkish, Polish, Hungarian, Brazilian Portuguese, and Spanish) and influenced independently edited encyclopedias in French and Greek. Britannica Concise is its one-volume edition.
+1. **Columbia** complements Britannica as a leading one-volume encyclopedia—its preface calls it "the handiest one-stop, one-volume" reference—adding a second **English-language** and **Western** perspective.
+1. **MyPedia** and **JoongAng** add **Asian** and **Eastern** perspectives that Britannica and Columbia alone do not cover.
+1. **MyPedia** (Japanese): published by Heibonsha (平凡社), a leading Japanese encyclopedia publisher. Its 1931 encyclopedia established 百科事典 as the standard term for "encyclopedia" across East Asia, and the publisher is also known for Tōyō Bunko (東洋文庫), a major collection of classics from the Islamic world, India, China, Korea, and other parts of Asia.
+1. **JoongAng** (Korean): published by JoongAng Ilbo, a major Korean newspaper, with about 47,000 headwords and 6,000 audio-visual items. It is notably strong in IT and technology, including entries such as "전기자동차" (electric car), "가상현실" (virtual reality), and "태양전지" (solar cell).
+1. Selected MyPedia and JoongAng entries are included in the **Common** module to bring an **Eastern perspective** to global topics.
 
-## Sources
+### Where the Data Comes From
 
 | Work | Edition, publisher, and latest year found in source text | Source entries | Source cross-references |
 |------|-----------------------------------------------------------|---------------:|-------------------------|
@@ -44,9 +45,7 @@ The goal is a quick look at the whole picture of knowledge. Each work has one jo
 
 "Source entries" excludes redirects and entries that only say "See X". The rules are approximate for Columbia and JoongAng, so their counts are estimates.
 
-The years come from a random sample of 5,000 source entries per work (2026-11-12). The estimate excludes publication dates, planned events, and Wikipedia updates.
-
-The marks `B`, `C`, `M`, and `J` after a headword identify the works that cover the topic. They do not imply that the sources agree on every fact. The lowercase `w` marks material based on Wikipedia. `U` marks new and expanded entries.
+The marks `B`, `C`, `M`, and `J` after a headword identify the works that cover the topic. They do not imply that the sources agree on every fact. The lowercase `w` marks new articles and expanded passages based on Wikipedia. `U` marks updates from yearbook news and official population, administrative, and statistical records. An article gets `U` only once, even if it has several such updates.
 
 ### Where to find each work
 
@@ -80,30 +79,32 @@ Local (지역편) covers the American, Japanese and Korean modules.
 
 Each module has its own body and its own index of headwords and aliases. Only the Common module starts with the preface and the source legend.
 
+The page counts below refer to the public editions.
+
 | Module | What it holds | Entries | New<br>Updated | Words (Original)<br>(Korean) | Pages (Original)<br>(Korean) |
 |--------|---------------|--------:|--------------:|----------------------------------:|----------------------------------:|
-| Common | Topics of worldwide interest<br>English | 71,064 | 646<br>21,866 | 6,693,228<br>4,350,744 | 2,870<br>2,520 |
-| Japanese | Topics about Japan<br>Japanese | 18,263 | 109<br>5,360 | 1,758,848<br>980,380 | 549<br>553 |
-| Korean | Topics about Korea<br>Korean | 17,145 | 133<br>3,226 | 739,905<br>739,905 | 410<br>410 |
-| American | Topics about the United States<br>English | 6,407 | 95<br>1,893 | 671,950<br>461,443 | 290<br>267 |
-| **Total per edition** | | **112,879** | **983<br>32,345** | **9,863,931<br>6,532,472** | **4,123<br>3,754** |
+| Common | Topics of worldwide interest<br>English | 71,064 | 646<br>21,867 | 6,693,228<br>4,350,744 | 2,734<br>2,377 |
+| Japanese | Topics about Japan<br>Japanese | 18,263 | 109<br>5,360 | 1,758,848<br>980,380 | 526<br>524 |
+| Korean | Topics about Korea<br>Korean | 17,145 | 133<br>3,226 | 739,905<br>739,905 | 386<br>386 |
+| American | Topics about the United States<br>English | 6,407 | 95<br>1,893 | 671,950<br>461,443 | 274<br>245 |
+| **Total per edition** | | **112,879** | **983<br>32,346** | **9,863,931<br>6,532,472** | **3,924<br>3,536** |
 
-**Words** are estimates: the November 28 counts scaled by the growth of each module’s article text (words separated by spaces; characters for Japanese). **New** and **Updated** are cumulative counts for the current edition, measured against the original render inputs. **New** counts entries added since those inputs. **Updated** counts original entries that remain in the edition and differ in either language. Each article ID counts once in its current module, and the two counts do not overlap.
+**New** counts articles added since the first build. **Updated** counts earlier articles that changed in either language, including edits to text, headwords, dates, or module assignment, not only factual updates. Each article is counted once in its current module and never in both categories.
 
 ## Updates since the source years
 
-The four works end around 1995–2006. Selected facts were brought up to date with new articles, new passages, and revised facts such as office holders, organizations, population figures, and people's birth and death years. The sources were Wikipedia, a set of world yearbooks written for 1995–2025, and official records. All of this material is rewritten in new wording, never copied. Articles with Wikipedia-based material are marked `w`, and new or expanded entries are marked `U`. See [Updating facts since the source years](./README.build.md#6-updating-facts-since-the-source-years) for details.
+The four works end around 1995–2006. Selected facts were brought up to date with new articles, new passages, and revised facts such as office holders, organizations, population figures, and people's birth and death years. The sources were Wikipedia, a set of world yearbooks written for 1995–2025, and official records. All of this material is rewritten in new wording, never copied. New articles and expanded passages based on Wikipedia are marked `w`. Updates from yearbook news and official records are marked `U`. See [Updating facts since the source years](docs/build.md#6-updating-facts-since-the-source-years) for details.
 
 ## Subject shares
 
-This table is from before the final same-headword decisions and does not include the 578 new W entries. All PERSON entries count under **People**, regardless of field. Other entries are grouped by field:
+This table reflects counts before the final same-headword pass and excludes the 578 new W entries. All PERSON entries count under **People**, regardless of field. Other entries are grouped as follows:
 
 - History and politics: history, politics and law, military.
 - Science, medicine and technology: life science, physics and chemistry, mathematics, earth and space, technology, medicine.
 - Religion, philosophy and thought: religion and myth, philosophy and thought.
 - Arts, literature and music: literature, visual arts and architecture, music, performing arts and film, language.
 - Economy, law and society: economy and business, society, education and psychology, daily culture, sports and games.
-- Other: the model answered UNSURE.
+- Other: entries the classifier marked `UNSURE`.
 
 | Subject | Common | Japanese | Korean | American |
 |---|---|---|---|---|
@@ -118,10 +119,9 @@ This table is from before the final same-headword decisions and does not include
 
 ## Limitations and status
 
-- Authority control relies on AI knowledge, supplemented by official terminology and rule-based audits, to ensure cross-translation consistency. Some animal and plant terms may not be accurate, but the original headwords are also provided.
+- Authority control combines AI-generated knowledge, Wikidata verification, official terminology, and rule-based audits to ensure cross-translation consistency. Some animal and plant terms may be inaccurate; original headwords are provided for reference.
 - Similarity between entries is evaluated using embeddings, rule-based output checks, and LLM-as-a-Judge, with some human review.
+- Wikipedia serves as the primary source. Prose from existing reference encyclopedias is excluded; they are used only for fact-checking. Text similarity and potential copying are assessed through automated processes.
 - Automated release checks cover copied text, article coverage, and PDF navigation. They do not replace a full visual or translation review.
 
----
-
-See [How the book was built](./README.build.md) for how the sources were read, matched, merged, rewritten, and updated.
+Read the [Korean (한국어) version](docs/ko-kr/README.md).
