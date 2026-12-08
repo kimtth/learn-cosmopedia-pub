@@ -8,10 +8,10 @@ The Cosmopedia Public Edition is a concise encyclopedia written primarily from *
 
 ## 1. Why We Consider the Public Edition Safe to Publish
 
-Copyright protects creative expression and structure, not underlying facts. The public edition applies the following measures across all 208,613 entries to minimize copyright risk:
+Copyright protects creative expression and structure, not underlying facts. The public edition applies the following measures across all 210,399 entries to minimize copyright risk:
 
 - **Independent writing anchored in Wikipedia**: Wikipedia (CC BY-SA 4.0) serves as the primary source, and prose from existing reference encyclopedias is excluded in favor of newly written text.
-- **Full-corpus similarity screening**: All 208,613 entries across seven modules (both the Original and Korean editions) pass the text-overlap thresholds and cross-language literal-translation checks described in Section 4 (zero failures).
+- **Full-corpus similarity screening**: All 210,399 entries across seven modules (both the Original and Korean editions) pass the text-overlap thresholds and cross-language literal-translation checks described in Section 4 (zero failures).
 - **Non-text elements cleared**: Copyrighted images from reference encyclopedias are omitted, and every PDF font is an open-source font licensed under SIL OFL 1.1.
 
 ---
@@ -21,7 +21,7 @@ Copyright protects creative expression and structure, not underlying facts. The 
 The Cosmopedia Public Edition is not a summary of any single reference work. It combines original editorial design, writing, and translation:
 
 - **Cross-lingual synthesis and modular design**: Headwords from four reference encyclopedias across English, Japanese, and Korean were cross-matched and reorganized into four standalone modules—**Common** (global topics) and three **Local** modules (**American**, **Japanese**, and **Korean**).
-- **New articles and modern updates**: To cover developments from 1995 to 2025 after the reference editions ended, **983 new entries** were written and **32,346 entries** were updated using official statistics, yearbooks, and Wikipedia.
+- **New articles and modern updates**: To cover developments from 1995 to 2026 after the reference editions ended, **2,105 new entries** were written and **37,367 entries** were updated using official statistics, yearbooks, and Wikipedia.
 - **Original rewriting and Korean Edition**: Original-language entries were rewritten from scratch, and the Common, American, and Japanese modules were translated to create an independent **Korean Edition**.
 - **Authority control, indexing, and typography**: Authority control linking headwords, native names, and aliases across three languages was built primarily using **Wikidata**, alongside unified per-module indexes, standardized Korean transliterations, and a custom three-column layout.
 
@@ -131,8 +131,8 @@ Every font embedded in the public edition PDFs is an open-source font licensed u
 
 Only the following two PDFs are published:
 
-- **Original Edition** (`Cosmopedia_Original_Edition.pdf`, 3,924 pages): Common (2,734 pp.), Japanese (526 pp.), Korean (386 pp.), American (274 pp.)
-- **Korean Edition** (`Cosmopedia_Korean_Edition.pdf`, 3,536 pages): Common-KO (2,377 pp.), Japanese-KO (524 pp.), Korean (386 pp.), American-KO (245 pp.)
+- **Original Edition** (`Cosmopedia_Original_Edition.pdf`, 3,987 pages): Common (2,788 pp.), Japanese (530 pp.), Korean (390 pp.), American (275 pp.)
+- **Korean Edition** (`Cosmopedia_Korean_Edition.pdf`, 3,594 pages): Common-KO (2,426 pp.), Japanese-KO (528 pp.), Korean (390 pp.), American-KO (246 pp.)
 
 ### About Wikipedia's CC BY-SA 4.0 License
 

@@ -11,11 +11,11 @@ Each stage feeds the next. The pipeline ran mostly automatically, with human and
 | Work | Format and method | Records read | Source entries |
 |------|-------------------|-------------:|---------------:|
 | Britannica Concise | PDF with a text layer. | 28,293 | 25,288 |
-| Columbia | PDF with an OCR text layer, plus the 2022 electronic edition (see below). | 51,190 (PDF only) | 41,551 (PDF only) |
+| Columbia | PDF with an OCR text layer, plus the 2022 electronic edition (see below). | 59,548<br>(51,190 PDF + 8,358 electronic only) | 49,905<br>(41,547 PDF + 8,358 electronic only) |
 | MyPedia | Dictionary file converted to plain text. | 142,319 | 53,828 |
 | JoongAng '97 | WinHelp/MediaView file, decoded with a custom reader. | 46,746 | 44,464 |
 
-Columbia exists as a scanned PDF (3,202 pages) with an error-prone OCR text layer and as a 2022 electronic edition with 46,204 records. The table above counts only the PDF. Each Columbia entry falls into one of three cases:
+Columbia exists as a scanned PDF (3,202 pages) with an error-prone OCR text layer and as a 2022 electronic edition with 46,204 records. The table above counts both: PDF records plus electronic records with no PDF counterpart. Each Columbia entry falls into one of three cases:
 
 - **In both.** The electronic text replaces the OCR text, while the entry keeps its PDF ID.
 - **Electronic only.** 8,358 records have no PDF counterpart and are added on top of the PDF count.
@@ -84,7 +84,7 @@ The four works end around 1995–2006. The steps below brought selected facts up
 
 - **Sources.** Offline 2026 Wikipedia snapshots came first, supplemented by official statistics, laws, and institutional records where needed.
 - **Wikipedia additions.** Wikipedia supplied 578 new articles on major later subjects and 1,023 passages across 1,021 existing articles. Wikipedia was used solely for facts—its text was rewritten rather than copied. These are called W additions and marked `w`. The edition also includes 796 body replacements and six article merges.
-- **Yearbook review.** Annual **yearbooks** (1995–2025) were compiled from Wikipedia and official records. Their topics—along with a checklist of office holders, political parties, and award ceremonies for the same period—were compared against existing articles. Keeping only subjects with lasting importance and solid evidence produced 147 new articles and 34 expanded ones.
+- **Yearbook review.** Annual **yearbooks** (1995–2026) were compiled from Wikipedia and official records. Their topics—along with a checklist of office holders, political parties, and award ceremonies for the same period—were compared against existing articles. Keeping only subjects with lasting importance and solid evidence produced 147 new articles and 34 expanded ones. A later audit checked every new article against the 1995–2026 yearbooks and against Time Person of the Year and world-thinker lists; it added 213 new articles, including 80 people, and filled 251 missing death years. A discovery audit then looked for missing subjects without choosing topics in advance: Wikidata items were matched by sitelink count against the records, with a threshold per domain set where existing coverage is about 75%, and Korean and Japanese Wikipedia pageview leaders were matched separately because those subjects have few language editions. After editorial review it added 380 new articles and about 450 cross-references, some of them after a supplement sentence.
 - **People and offices.** Recent deaths, office-holder changes, and prize-winner lists were updated through 2026.
 - **Organizations.** 50 company and institution entries were updated for renames, mergers, and closures. Each retains its ID, with the former name pointing to the new headword.
 - **Places.** Population figures and Japanese municipal mergers were updated, with each figure stating its reference year.

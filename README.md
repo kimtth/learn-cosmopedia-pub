@@ -16,8 +16,8 @@ From left to right: the cover, a Common page in English, a Korean page, and a Ja
 
 **At a glance**
 
-- 112,879 articles in four modules: `B` 24,566; `C` 44,173; `M` 51,646; `J` 42,210; `w` 9,014; `U` 1,959. Marks overlap.
-- Two editions: the **Original** edition (3,924 pages) keeps each module in its own language, and the **Korean** edition (3,536 pages) translates the Common, American, and Japanese modules into Korean.
+- 113,830 articles in four modules: `B` 24,813; `C` 44,592; `M` 53,482; `J` 44,199; `w` 9,610; `U` 1,959. Marks overlap.
+- Two editions: the **Original** edition (3,987 pages) keeps each module in its own language, and the **Korean** edition (3,594 pages) translates the Common, American, and Japanese modules into Korean.
 - These page counts refer to the public editions.
 - Pages are 241.4 × 312.4 mm with three columns. Each module has its own index of headwords and lookup names after its text.
 
@@ -39,7 +39,7 @@ Cosmopedia aims to give readers a concise view of the whole landscape of knowled
 | Work | Edition, publisher, and latest year found in source text | Source entries | Source cross-references |
 |------|-----------------------------------------------------------|---------------:|-------------------------|
 | Britannica Concise Encyclopedia (B)<br>English | © 2006 Encyclopædia Britannica, Inc., Chicago<br>Latest year: 2006 | 25,288 | About 76,000 printed references |
-| The Columbia Encyclopedia, Sixth Edition (C)<br>English | Ed. Paul Lagasse, Columbia University Press, © 2000 (PDF text: 2000; electronic reference, © 2022: about 2021)<br>Latest year: 2000 (PDF); about 2021 (electronic) | 41,551 | About 62,000 (print scan estimate); 90,555 links (electronic) |
+| The Columbia Encyclopedia, Sixth Edition (C)<br>English | Ed. Paul Lagasse, Columbia University Press, © 2000 (PDF text: 2000; electronic reference, © 2022: about 2021)<br>Latest year: 2000 (PDF); about 2021 (electronic) | 49,905<br>(41,547 PDF + 8,358 electronic only) | About 62,000 (print scan estimate); 90,555 links (electronic) |
 | 百科事典マイペディア, MyPedia (M)<br>Japanese | Heibonsha (平凡社), 1998<br>Latest year: about 1995 | 53,828 | 192,733 links, excluding standalone redirects |
 | 중앙 멀티미디어백과, JoongAng Multimedia Encyclopedia '97 (J)<br>Korean | JoongAng Ilbo (중앙일보사), 1997<br>Latest year: about 1995 | 44,464 | 211,278 links in named entries |
 
@@ -83,17 +83,17 @@ The page counts below refer to the public editions.
 
 | Module | What it holds | Entries | New<br>Updated | Words (Original)<br>(Korean) | Pages (Original)<br>(Korean) |
 |--------|---------------|--------:|--------------:|----------------------------------:|----------------------------------:|
-| Common | Topics of worldwide interest<br>English | 71,064 | 646<br>21,867 | 6,693,228<br>4,350,744 | 2,734<br>2,377 |
-| Japanese | Topics about Japan<br>Japanese | 18,263 | 109<br>5,360 | 1,758,848<br>980,380 | 526<br>524 |
-| Korean | Topics about Korea<br>Korean | 17,145 | 133<br>3,226 | 739,905<br>739,905 | 386<br>386 |
-| American | Topics about the United States<br>English | 6,407 | 95<br>1,893 | 671,950<br>461,443 | 274<br>245 |
-| **Total per edition** | | **112,879** | **983<br>32,346** | **9,863,931<br>6,532,472** | **3,924<br>3,536** |
+| Common | Topics of worldwide interest<br>English | 71,763 | 1,515<br>26,554 | 6,499,832<br>4,109,492 | 2,788<br>2,426 |
+| Japanese | Topics about Japan<br>Japanese | 18,375 | 221<br>5,408 | 815,422<br>898,231 | 530<br>528 |
+| Korean | Topics about Korea<br>Korean | 17,261 | 250<br>3,293 | 647,229<br>647,229 | 390<br>390 |
+| American | Topics about the United States<br>English | 6,431 | 119<br>2,112 | 662,946<br>415,679 | 275<br>246 |
+| **Total per edition** | | **113,830** | **2,105<br>37,367** | **8,625,429<br>6,070,631** | **3,987<br>3,594** |
 
-**New** counts articles added since the first build. **Updated** counts earlier articles that changed in either language, including edits to text, headwords, dates, or module assignment, not only factual updates. Each article is counted once in its current module and never in both categories.
+**New** counts articles added since the first build. **Updated** counts earlier articles that changed in either language, including edits to text, headwords, dates, or module assignment, not only factual updates. Each article is counted once in its current module and never in both categories. **Words** are counted from the public-edition text: whitespace-separated words in English and Korean. Japanese has no spaces between words, so its text is split into words with a morphological analyser (fugashi with UniDic); a run of nouns with their prefixes and suffixes counts as one word, like a Korean 어절.
 
 ## Updates since the source years
 
-The four works end around 1995–2006. Selected facts were brought up to date with new articles, new passages, and revised facts such as office holders, organizations, population figures, and people's birth and death years. The sources were Wikipedia, a set of world yearbooks written for 1995–2025, and official records. All of this material is rewritten in new wording, never copied. New articles and expanded passages based on Wikipedia are marked `w`. Updates from yearbook news and official records are marked `U`. See [Updating facts since the source years](docs/build.md#6-updating-facts-since-the-source-years) for details.
+The four works end around 1995–2006. Selected facts were brought up to date with new articles, new passages, and revised facts such as office holders, organizations, population figures, and people's birth and death years. The sources were Wikipedia, a set of world yearbooks written for 1995–2026, and official records. All of this material is rewritten in new wording, never copied. New articles and expanded passages based on Wikipedia are marked `w`. Updates from yearbook news and official records are marked `U`. See [Updating facts since the source years](docs/build.md#6-updating-facts-since-the-source-years) for details.
 
 ## Subject shares
 
