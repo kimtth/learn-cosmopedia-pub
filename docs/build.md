@@ -3,7 +3,7 @@
 Each stage feeds the next. The pipeline ran mostly automatically, with human and model review at the checkpoints below.
 
 <p align="center">
-<img src="../images/build-flow.webp" width="480" alt="Flowchart of the build: read the four works, find candidate pairs, judge whether they describe the same subject, group them into concepts, choose the module, write new articles, check and correct them, add revisions from outside sources, and produce the Original and Korean editions.">
+<img src="../images/build-flow.webp" width="480" alt="Flowchart of the build: read the four works, find candidate pairs, judge whether they describe the same subject, group them into concepts, choose the module, write new articles, check and correct them, add revisions from outside sources, and produce the Multilingual and Korean editions.">
 </p>
 
 ## 1. Reading the sources
@@ -23,6 +23,32 @@ Columbia exists as a scanned PDF (3,202 pages) with an error-prone OCR text laye
 
 Redirects and "See X" entries are not counted as source entries. The extracted text contains minor flaws, such as occasional misparsed headwords or dropped characters. Pictures were also extracted from Britannica Concise, MyPedia, and JoongAng '97, though they are not printed in the books.
 
+### Where to find each work
+
+Open Library search supplied the ISBNs and work pages below.
+
+| Work | Online version | Book info |
+|------|----------------|-----------|
+| Britannica Concise (B) | [Britannica](https://www.britannica.com/). The old Concise site is gone. | 2006 edition: [Open Library](https://openlibrary.org/works/OL19468954W), 2,115 pages, ISBN 978-1-59339-293-2 |
+| The Columbia Encyclopedia, 6th ed. (C) | [Encyclopedia.com](https://www.encyclopedia.com/) | 2000 edition: [Open Library](https://openlibrary.org/works/OL17011918W), 3,156 pages, ISBN 978-0-7876-5015-5 |
+| MyPedia (M) | [Kotobank](https://kotobank.jp/dictionary/mypedia/) | Latest edition: *MyPedia* (新装新訂), 1995, 1,653 pages, ISBN 978-4-582-09631-6. [Bibliographic record](https://www.books.or.jp/book-details/9784582096316) |
+| JoongAng '97 (J) | No known online version. | Closest book: 《Eureka 중앙백과사전》 (1995), 2,243 pages. [National Library of Korea catalog](https://www.nl.go.kr/NL/contents/search.do?pageNum=1&pageSize=10&srchTarget=total&kwd=Eureka+%EC%A4%91%EC%95%99백과사전) |
+
+### Works read but not used
+
+Two more one-volume works were extracted and then left out of every module:
+
+| Work | Edition, publisher, and book info | Scan used | Entries extracted |
+|------|-----------------------------------|-----------|------------------:|
+| Der Brockhaus in einem Band<br>German | Jubiläumsedition 2005, 11th updated edition, F. A. Brockhaus, Leipzig and Mannheim<br>1,024 pages, ISBN 978-3-7653-1681-4. [Open Library](https://openlibrary.org/works/OL9093993W) | [Internet Archive](https://archive.org/details/derbrockhausinei0000unse), 1,030 PDF pages | 26,296 |
+| El Pequeño Larousse Ilustrado<br>Spanish | Larousse Editorial, Barcelona, 2019 per the Internet Archive record (the preface says the work began in 1912)<br>[Open Library](https://openlibrary.org/works/OL43191211W) | [Internet Archive](https://archive.org/details/elpequenolaarous0000vari), 1,928 PDF pages | 73,364 |
+
+They were left out for three reasons:
+
+1. **Text quality.** Both are available to this project only as archived PDF scans of the printed books. The text layer comes from OCR (optical character recognition), so it has many reading errors. Some Larousse pages are cut off at the left edge, and some accents are lost. The extracted text does not reliably match what the book prints.
+2. **Short entries.** Most entries are one or two lines long, so they add few facts.
+3. **Overlap.** Most of their topics are already covered by the four works above.
+
 ## 2. Matching entries and choosing headwords
 
 The four works often describe the same subject under different names. Cosmopedia groups matching entries into a single **concept**, writes one article for it, and assigns one headword.
@@ -39,7 +65,7 @@ The process is conservative: it may miss a valid merge by design so that two dif
 
 **Choosing headwords**
 
-- **English headwords** come from Britannica first, then Columbia. Concepts found only in MyPedia or JoongAng receive an English headword only when it can be sourced or translated with confidence; otherwise they move to the Japanese or Korean module.
+- **English headwords** come from Britannica first, then Columbia. Concepts found only in MyPedia or JoongAng receive an English headword only when it can be sourced or translated with confidence; otherwise they move to the Japan or Korea module.
 - **Person headwords** start with the surname, following library name-authority files and language-specific rules.
 - **Korean headwords** follow the official Korean rules for foreign-word transliteration.
 - When two different subjects share a name, a short qualifier is added to the headword.
@@ -60,11 +86,11 @@ A headword is the common or proper name a reader would look up. Names were check
 
 Each concept is assigned by the first rule that applies:
 
-1. A topic in Britannica, or in two or more of the four works, goes to Common (Columbia counts as one work; Wikipedia does not count as a work).
+1. A topic in Britannica, or in two or more of the four works, goes to World (Columbia counts as one work; Wikipedia does not count as a work).
 2. A topic specific to Korea, Japan, or the United States goes to that country's module.
-3. Any other topic of clear worldwide interest goes to Common.
+3. Any other topic of clear worldwide interest goes to World.
 
-Source language alone does not determine the module. Subsequent reviews moved non-local entries out of the Korean and Japanese modules into Common.
+Source language alone does not determine the module. Subsequent reviews moved non-local entries out of the Korea and Japan modules into World.
 
 ## 4. Writing the articles
 
@@ -89,6 +115,18 @@ The four works end around 1995–2006. The steps below brought selected facts up
 - **Organizations.** 50 company and institution entries were updated for renames, mergers, and closures. Each retains its ID, with the former name pointing to the new headword.
 - **Places.** Population figures and Japanese municipal mergers were updated, with each figure stating its reference year.
 - **Wording.** *JoongAng* occasionally uses “our country” (우리나라); where the country is clear from context, the explicit country name replaces it.
+- **Expanded articles.** 2,164 articles were expanded beyond the source texts: 743 STEM articles, 185 overview articles for academic fields and world history, and 1,236 articles that carry formulas, figures, maps, tables or diagrams. The total is a simple sum; an article in more than one group is counted in each group.
+
+### Supplementary sources
+
+Wikipedia was the main source, but not the only one. These sources also helped choose subjects, check facts, and spell names; their text was not copied.
+
+- **Reference data**: Wikidata for authority control and coverage audits; the [Encyclopedia of Korean Culture](https://encykorea.aks.ac.kr/) (한국민족문화대백과사전) for Korean subjects.
+- **Books and subject lists**: Peter Watson's *Ideas* and *The Modern Mind* (intellectual history); Ian Stewart's *In Pursuit of the Unknown: 17 Equations That Changed the World*; the *Britannica Propædia* and [*Gakumon no Shikumi Jiten*](https://ci.nii.ac.jp/ncid/BB21129196) (学問のしくみ事典, ISBN 978-4-534-05368-8) (academic fields); the Millennium Prize Problems; *Time* Person of the Year and world-thinker lists (*Foreign Policy*, *Prospect*).
+- **Yearbooks and news**: Wikipedia year pages and current-events portals (1995–2026), official award records, and agency and company announcements.
+- **Official statistics**: national statistics offices, such as the U.S. Census Bureau, Japan's e-Stat, and Korea's resident registration statistics.
+- **Name spelling**: the National Institute of Korean Language's transliteration rules and Japan's Agency for Cultural Affairs notice on loanword spelling (1991).
+- **Maps**: [Natural Earth](https://www.naturalearthdata.com/) public-domain data.
 
 ### Revision policy
 

@@ -1,6 +1,6 @@
 # Cosmopedia Public Edition Guide
 
-The Cosmopedia Public Edition is a concise encyclopedia written primarily from **Wikipedia (CC BY-SA 4.0)** and typeset exclusively with open-source fonts. Existing reference encyclopedias were used only for headword selection and factual verification or citation.
+The Cosmopedia Public Edition is a concise encyclopedia that uses **Wikipedia (CC BY-SA 4.0)** as its primary source and is typeset exclusively with open-source fonts. Existing reference encyclopedias were used only for headword selection and factual verification or citation.
 
 > This guide explains our copyright compliance principles, writing standards, and limitations for readers. It is not legal advice.
 
@@ -8,11 +8,11 @@ The Cosmopedia Public Edition is a concise encyclopedia written primarily from *
 
 ## 1. Why We Consider the Public Edition Safe to Publish
 
-Copyright protects creative expression and structure, not underlying facts. The public edition applies the following measures across all 210,399 entries to minimize copyright risk:
+Copyright protects creative expression and structure, not underlying facts. The public edition applies the following measures across all 210,554 entries to minimize copyright risk:
 
-- **Independent writing anchored in Wikipedia**: Wikipedia (CC BY-SA 4.0) serves as the primary source, and prose from existing reference encyclopedias is excluded in favor of newly written text.
-- **Full-corpus similarity screening**: All 210,399 entries across seven modules (both the Original and Korean editions) pass the text-overlap thresholds and cross-language literal-translation checks described in Section 4 (zero failures).
-- **Non-text elements cleared**: Copyrighted images from reference encyclopedias are omitted, and every PDF font is an open-source font licensed under SIL OFL 1.1.
+- **Wikipedia as the primary source**: Wikipedia (CC BY-SA 4.0) serves as the primary source, and prose from existing reference encyclopedias is not used.
+- **Full-corpus similarity screening**: All 210,554 entries across seven modules (both the Multilingual and Korean editions) pass the text-overlap thresholds and cross-language literal-translation checks described in Section 4 (zero failures).
+- **Non-text elements cleared**: Copyrighted images from reference encyclopedias are omitted; the only figures are diagrams the project drew itself as SVG (Section 7), and every PDF font is an open-source font licensed under SIL OFL 1.1.
 
 ---
 
@@ -20,12 +20,12 @@ Copyright protects creative expression and structure, not underlying facts. The 
 
 The Cosmopedia Public Edition is not a summary of any single reference work. It combines original editorial design, writing, and translation:
 
-- **Cross-lingual synthesis and modular design**: Headwords from four reference encyclopedias across English, Japanese, and Korean were cross-matched and reorganized into four standalone modules—**Common** (global topics) and three **Local** modules (**American**, **Japanese**, and **Korean**).
-- **New articles and modern updates**: To cover developments from 1995 to 2026 after the reference editions ended, **2,105 new entries** were written and **37,367 entries** were updated using official statistics, yearbooks, and Wikipedia.
-- **Original rewriting and Korean Edition**: Original-language entries were rewritten from scratch, and the Common, American, and Japanese modules were translated to create an independent **Korean Edition**.
+- **Cross-lingual synthesis and modular design**: Headwords from four reference encyclopedias across English, Japanese, and Korean were cross-matched and reorganized into four standalone modules—**World** (global topics) and three **Region** modules (**United States**, **Japan**, and **Korea**).
+- **New articles and modern updates**: To cover developments from 1995 to 2026 after the reference editions ended, **2,266 new entries** were written and **39,050 entries** were updated using official statistics, yearbooks, and Wikipedia.
+- **Original rewriting and Korean Edition**: Original-language entries were rewritten from scratch, and the World, United States, and Japan modules were translated to create an independent **Korean Edition**.
 - **Authority control, indexing, and typography**: Authority control linking headwords, native names, and aliases across three languages was built primarily using **Wikidata**, alongside unified per-module indexes, standardized Korean transliterations, and a custom three-column layout.
 
-Under U.S. copyright law (17 U.S.C. §§ 101, 103) and Korean copyright law (Article 6), copyright protects both independent written expression and original compilations whose **selection and arrangement** of material reflect creative judgment. Only two PDFs—`Cosmopedia_Original_Edition.pdf` and `Cosmopedia_Korean_Edition.pdf`—are published; the software and typesetting code used to build them are not published.
+Under U.S. copyright law (17 U.S.C. §§ 101, 103) and Korean copyright law (Article 6), copyright protects both independent written expression and original compilations whose **selection and arrangement** of material reflect creative judgment. Only two PDFs—`Cosmopedia_Multilingual_Edition.pdf` and `Cosmopedia_Korean_Edition.pdf`—are published; the software and typesetting code used to build them are not published.
 
 ---
 
@@ -58,7 +58,7 @@ Every entry was compared **individually** against each reference entry on the sa
 
 ## 5. Rewriting Standards and Prompts
 
-For each rewritten entry, the model received the matching **Wikipedia article (primary source)** alongside a **fact checklist**. When Wikipedia covered the same subject, the model prioritized Wikipedia's facts and newer figures while writing every sentence from scratch.
+For each rewritten entry, the model received the matching **Wikipedia article (primary source)** alongside a **fact checklist**. When Wikipedia covered the same subject, the model prioritized Wikipedia's facts and newer figures.
 
 **Article rewriting system prompt** (`{style}` specifies the target encyclopedia register for each language)
 ```text
@@ -107,13 +107,20 @@ Keep every fact; add nothing. Each article starts with an "ID:" line. Reply with
 
 ---
 
-## 7. Why Images Are Omitted
+## 7. Images and Figures
 
-The public edition PDFs contain text only and omit images for three reasons:
+The public edition PDFs print no photographs, paintings, maps, or other pictures, for three reasons:
 
 - Images from existing reference encyclopedias are copyrighted and cannot be included.
 - Even when sourcing replacement images from public repositories, verifying the actual copyright and license status of tens of thousands of individual images is difficult.
 - Accurately confirming that an image matches the exact subject of an entry—distinguishing people with the same name, places with shared names, and historical context—is complex and prone to mismatch.
+
+Instead, some articles carry figures drawn for this project:
+
+- **Newly drawn**: Each figure is a new SVG vector drawing generated by the project's own scripts. The figures are tables such as the periodic table, graphs computed from formulas, and schematic diagrams of structures and processes, such as cross-sections, circuits, sports fields, and board layouts.
+- **Built from facts**: Values come from the article itself, Wikipedia, Wikidata, or official rules and standards (for example, field dimensions from the rules of the governing body). The caption says so when a proportion is exaggerated or a value is only an example.
+- **No copied artwork**: No figure traces or copies an existing illustration, photograph, survey drawing, or map.
+- **Same fonts as the text**: Figure labels are set in the OFL fonts listed in Section 8 and converted to outlines, so the PDFs embed no other font.
 
 ---
 
@@ -131,8 +138,8 @@ Every font embedded in the public edition PDFs is an open-source font licensed u
 
 Only the following two PDFs are published:
 
-- **Original Edition** (`Cosmopedia_Original_Edition.pdf`, 3,987 pages): Common (2,788 pp.), Japanese (530 pp.), Korean (390 pp.), American (275 pp.)
-- **Korean Edition** (`Cosmopedia_Korean_Edition.pdf`, 3,594 pages): Common-KO (2,426 pp.), Japanese-KO (528 pp.), Korean (390 pp.), American-KO (246 pp.)
+- **Multilingual Edition** (`Cosmopedia_Multilingual_Edition.pdf`, 4,127 pages): World (2,918 pp.), Japan (533 pp.), Korea (394 pp.), United States (277 pp.)
+- **Korean Edition** (`Cosmopedia_Korean_Edition.pdf`, 3,720 pages): World (2,544 pp.), Japan (530 pp.), Korea (394 pp.), United States (247 pp.)
 
 ### About Wikipedia's CC BY-SA 4.0 License
 
@@ -141,5 +148,3 @@ Wikipedia—the primary factual source used to write the public edition—is pro
 - **Share and adapt**: Anyone may copy, redistribute, translate, or build upon Wikipedia text for any purpose, including commercial use.
 - **Attribution (BY)**: Users must give appropriate credit, provide a link to the license, and indicate if changes were made.
 - **ShareAlike (SA)**: Derivative works that directly modify or adapt Wikipedia prose must be distributed under the same **CC BY-SA 4.0** license.
-
-Because the Cosmopedia Public Edition does not copy Wikipedia prose and is newly written as an independent work using Wikipedia for factual grounding, the public edition itself is not licensed under CC BY-SA 4.0.
