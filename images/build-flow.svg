@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="660" viewBox="0 0 720 660" role="img" aria-labelledby="title description">
   <title id="title">How the book was built</title>
-  <desc id="description">Read the four works, find and judge candidate pairs, group same-subject entries into concepts, choose a module, write new articles, check and correct them, add revisions from outside sources, and produce the Original and Korean editions.</desc>
+  <desc id="description">Read the four works, find and judge candidate pairs, group same-subject entries into concepts, choose a module, write new articles, check and correct them, add revisions, figures, maps and overview articles from outside sources, and produce the Multilingual and Korean editions.</desc>
   <defs>
     <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
       <path d="M0 0l8 4-8 4z" fill="#52667a"/>
@@ -46,7 +46,7 @@
       <text x="200" y="395">4. Write one new article per concept</text>
       <text x="200" y="465">5. Check and correct</text>
       <text x="200" y="535">Add revisions</text>
-      <text x="200" y="605">Original and Korean editions</text>
+      <text x="200" y="605">Multilingual and Korean editions</text>
       <text x="570" y="178">Keep the entries separate</text>
       <text x="570" y="535">Outside sources</text>
     </g>
@@ -54,11 +54,11 @@
     <text x="200" y="122">Name rules and text similarity propose pairs</text>
     <text x="200" y="195">A model judges each pair, then safety checks must pass</text>
     <text x="200" y="272">Each concept gets one headword</text>
-    <text x="200" y="342">Common, American, Japanese, or Korean</text>
-    <text x="200" y="412">Every sentence cites a source sentence</text>
+    <text x="200" y="342">World, United States, Japan, or Korea</text>
+    <text x="200" y="412">New wording, checked against every source</text>
     <text x="200" y="482">Programs, a model, and a comparison with the sources</text>
-    <text x="200" y="552">New articles, new facts, and birth and death years</text>
-    <text x="200" y="622">112,728 articles in four modules</text>
+    <text x="200" y="552">New articles, facts, figures, maps and overviews</text>
+    <text x="200" y="622">113,910 articles in four modules</text>
     <text x="570" y="196">Different, unsure, or conflicting</text>
     <text x="570" y="553">Wikipedia, yearbooks, official records</text>
     <text x="410" y="174" font-weight="600">No</text>
