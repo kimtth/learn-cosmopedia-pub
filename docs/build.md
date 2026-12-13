@@ -10,10 +10,11 @@ The output of each stage becomes the input for the next. Most of the pipeline ra
 
 | Work | Format and method | Records read | Source entries |
 |------|-------------------|-------------:|---------------:|
-| Britannica Concise | PDF with a text layer. | 28,293 | 25,288 |
+| Britannica Concise | PDF with a text layer. | 28,293 | 25,289 |
 | Columbia | PDF with an OCR text layer, plus the 2022 electronic edition (see below). | 59,548<br>(51,190 PDF + 8,358 electronic only) | 49,905<br>(41,547 PDF + 8,358 electronic only) |
 | MyPedia | Dictionary file converted to plain text. | 142,319 | 53,828 |
-| JoongAng '97 | WinHelp/MediaView file, decoded with a custom reader. | 46,746 | 44,464 |
+| JoongAng '97 | WinHelp/MediaView file, decoded with a custom reader. | 46,746 | 44,462 |
+| **Total** | | **276,906** | **173,484** |
 
 Columbia is available in two forms: a scanned PDF (3,202 pages) with an error-prone OCR text layer, and a 2022 electronic edition with 46,204 records. OCR means optical character recognition. The table counts the PDF records plus electronic records that have no PDF counterpart. Each Columbia entry was handled in one of three ways:
 
@@ -22,6 +23,16 @@ Columbia is available in two forms: a scanned PDF (3,202 pages) with an error-pr
 - **PDF only.** The OCR text is used after automatic fixes and review, but only when at least one other work also covers the topic. Entries supported only by OCR text are excluded.
 
 Redirects and "See X" entries are excluded from the source-entry counts. The extracted text has minor flaws, including occasional errors in reading headwords and missing characters. Pictures were also extracted from Britannica Concise, MyPedia, and JoongAng '97, but they are not printed in the books.
+
+### Editions used
+
+| Work | Edition, publisher, and latest year found in source text | Source entries | Source cross-references |
+|------|-----------------------------------------------------------|---------------:|-------------------------|
+| Britannica Concise Encyclopedia (B)<br>English | © 2006 Encyclopædia Britannica, Inc., Chicago<br>Latest year: 2006 | 25,289 | About 76,000 printed references |
+| The Columbia Encyclopedia, Sixth Edition (C)<br>English | Ed. Paul Lagasse, Columbia University Press, © 2000 (PDF text: 2000; electronic reference, © 2022: about 2021)<br>Latest year: 2000 (PDF); about 2021 (electronic) | 49,905<br>(41,547 PDF + 8,358 electronic only) | About 62,000 (print scan estimate); 90,555 links (electronic) |
+| 百科事典マイペディア, MyPedia (M)<br>Japanese | Heibonsha (平凡社), 1998<br>Latest year: about 1995 | 53,828 | 192,733 links, excluding standalone redirects |
+| 중앙 멀티미디어백과, JoongAng Multimedia Encyclopedia '97 (J)<br>Korean | JoongAng Ilbo (중앙일보사), 1997<br>Latest year: about 1995 | 44,462 | 211,278 links in named entries |
+| **Total** | | **173,484** | |
 
 ### Where to find each work
 
@@ -51,15 +62,20 @@ They were left out for three reasons:
 
 ## 2. Matching entries and choosing headwords
 
+A detailed Korean explanation of each step and its counts is in [entry-matching.md](ko-kr/entry-matching.md).
+
 The four works often use different names for the same subject. Cosmopedia groups entries about the same subject into a single **concept**, then writes one article and assigns one headword to that concept.
 
 **Matching and merging**
 
-1. **Clean.** Headwords were normalized while preserving their original spelling. Entries that only say "See X" became lookup names (aliases) for X.
-2. **Find candidates.** Name rules and embeddings (numeric representations used to find similar text) identified candidate pairs from each entry's headword and first 220 characters.
-3. **Judge.** A language model read up to 700 characters of each entry and answered `same`, `different`, or `unsure` across 159,389 pairs.
-4. **Guard.** A `same` verdict was accepted only if the resulting group remained consistent. Two entries from the same work were never merged. A merge was also blocked if any pair within the group was marked `different` or `unsure`. In total, 74,333 links passed.
-5. **Group.** Those links formed 130,303 concepts covering 171,878 member entries. 133 groups were split because biographical entries had conflicting birth or death years.
+1. **Clean.** Headwords were normalized for comparison; the printed headword keeps the original spelling. Entries that only say "See X" became lookup names (aliases) for X.
+2. **Find pairs.** Two entries from different works became a candidate pair when their normalized headwords matched or their embeddings (number lists that represent meaning) were similar.
+3. **Judge.** A language model read the start of both entries and decided whether they describe the same subject.
+4. **Join.** Each "same subject" pair joined two groups, unless another answer within the groups disagreed or both groups already held an entry from the same work.
+5. **Cut.** Joins between people with conflicting life dates were cut.
+6. **Result.** The 173,484 source entries in the table above, minus 1,606 Columbia entries whose scanned text could not be read, gave 171,878 entries. They formed **130,303 concepts**.
+
+By source: 103,135 concepts come from one work (MyPedia 36,175, Columbia 31,158, JoongAng 26,521, Britannica 9,281), 16,725 from two (JoongAng + MyPedia 6,117, Britannica + Columbia 5,628, and others), 6,479 from three, and 3,964 from all four.
 
 The process deliberately favors caution. It may miss a valid merge, but this reduces the risk of combining two different subjects.
 
@@ -104,32 +120,30 @@ Each concept received a new article in its module's language, based on all match
 - Headwords and Korean spellings of foreign names were checked against the naming rules and corrected.
 - Extraction flaws, such as text split across page boundaries, were repaired.
 
-## 6. Updating facts since the source years
+## 6. Updating facts since the encyclopedia editions were published
 
-The four works' coverage ends around 1995–2006. The steps below brought selected facts up to date. Every change required a source about the same subject; a matching name alone was not enough.
+The review focused on developments since the original works appeared and on gaps in their coverage. New articles covered subjects of lasting importance. Existing articles were updated to reflect changes in public office, awards, organizations, population, and administrative boundaries. Each revision required evidence about the same subject, not just a matching name.
 
-- **Sources.** Offline 2026 Wikipedia snapshots came first, supplemented by official statistics, laws, and institutional records where needed.
-- **Wikipedia additions.** Wikipedia supplied 578 new articles on major later subjects and 1,023 passages across 1,021 existing articles. Wikipedia was used solely for facts—its text was rewritten rather than copied. These are called W additions and marked `w`. The edition also includes 796 body replacements and six article merges.
-- **Yearbook review.** Annual **yearbooks** (1995–2026) were compiled from Wikipedia and official records. Their topics were compared with existing articles, along with a checklist of office holders, political parties, and award ceremonies for the same period. Only subjects with lasting importance and solid evidence were retained, resulting in 147 new articles and 34 expanded ones. A later audit checked every new article against the 1995–2026 yearbooks, Time Person of the Year, and world-thinker lists. It added 213 new articles, including 80 people, and filled 251 missing death years. A discovery audit then looked for missing subjects without choosing topics in advance. Wikidata items were compared with the records using sitelink counts, with a threshold for each domain set where existing coverage was about 75%. Korean and Japanese Wikipedia articles with high pageview counts were checked separately because those subjects appear in few language editions. After editorial review, the audit added 380 new articles and about 450 cross-references, some placed after a supplement sentence.
-- **People and offices.** Recent deaths, office-holder changes, and prize-winner lists were updated through 2026.
-- **Organizations.** 50 company and institution entries were updated for renames, mergers, and closures. Each retains its ID, with the former name pointing to the new headword.
-- **Places.** Population figures and Japanese municipal mergers were updated, with each figure stating its reference year.
-- **Wording.** *JoongAng* occasionally uses “our country” (우리나라); where the country is clear from context, the explicit country name replaces it.
-- **Macropaedia review.** The field overview articles were checked against the article outlines of the *Britannica Macropædia* (15th edition). Six overview groups were added: arts, literature, religion, law, education, and technology and industry.
-- **Expanded articles.** 2,246 articles were expanded beyond the source texts: 743 STEM articles (science, technology, engineering, and mathematics), 267 overview articles for academic fields and world history, and 1,236 articles that carry formulas, figures, maps, tables or diagrams. The total is a simple sum. An article that belongs to more than one group is counted in each group.
-- **Figures, maps and plates.** A later review added 52 structure and process figures (vehicles, ships, machines and manufacturing processes), first-level division and major-city maps for 16 countries, and 20 pages of picture plates at the end of the World module, with 1,261 photographs of art, animals, plants and World Heritage sites (see [copyright.md](copyright.md#7-images-and-figures)).
+Field overviews and world history articles were expanded to show how topics fit together. Formulas, diagrams, maps, and [illustrations](copyright.md#7-images-and-figures) supplemented the text where they made an explanation clearer.
 
 ### Supplementary sources
 
-Wikipedia was the main source, but other sources also helped with subject selection, fact-checking, and name spelling. Their text was not copied.
+Offline Wikipedia snapshots were the main source for updates. Additions based on Wikipedia are marked `w`. All new text was written in the compiler's own words.
 
-- **Reference data**: Wikidata for authority control and coverage audits; the [Encyclopedia of Korean Culture](https://encykorea.aks.ac.kr/) (한국민족문화대백과사전) for Korean subjects.
-- **Books and subject lists**: Peter Watson's *Ideas* and *The Modern Mind* (intellectual history); Ian Stewart's *In Pursuit of the Unknown: 17 Equations That Changed the World*; the *Britannica Propædia* and [*Gakumon no Shikumi Jiten*](https://ci.nii.ac.jp/ncid/BB21129196) (学問のしくみ事典, ISBN 978-4-534-05368-8) (academic fields); the article list of the *Britannica Macropædia* (15th edition, 694 long articles), which was compared with the records to find missing subjects and articles too short for their subject; the Millennium Prize Problems; *Time* Person of the Year and world-thinker lists (*Foreign Policy*, *Prospect*).
-- **Textbooks for STEM subjects**: the tables of contents of standard textbooks set which STEM topics and formulas to cover: OpenStax [*Chemistry 2e*](https://openstax.org/details/books/chemistry-2e) and [*Biology 2e*](https://openstax.org/details/books/biology-2e), *Campbell Biology*, Halliday's *Fundamentals of Physics*, Kreyszig's *Advanced Engineering Mathematics*, and MIT OpenCourseWare 18.02 (multivariable calculus), 18.03 (differential equations) and 18.06 (linear algebra).
-- **Yearbooks and news**: Wikipedia year pages and current-events portals (1995–2026), official award records, and agency and company announcements.
-- **Official statistics**: national statistics offices, such as the U.S. Census Bureau, Japan's e-Stat, and Korea's resident registration statistics.
-- **Name spelling**: the National Institute of Korean Language's transliteration rules and Japan's Agency for Cultural Affairs notice on loanword spelling (1991).
-- **Maps**: [Natural Earth](https://www.naturalearthdata.com/) public-domain data.
+- **Yearbooks and current events.** The compiler assembled [yearbooks](../world-yearbook/README.md) from Wikipedia year pages, current-events portals, and official records. Comparing them with existing articles and lists of officeholders, political parties, and award ceremonies helped identify omissions.
+- **People and awards.** *Time* Person of the Year and lists of leading thinkers from *Foreign Policy* and *Prospect* guided the biographical review. Official records helped verify changes in office and lists of prizewinners. For Korean biographies, the [Encyclopedia of Korean Culture](https://encykorea.aks.ac.kr/) (한국민족문화대백과사전) was a key source for birth and death years.
+- **Identity and coverage.** Wikidata helped match names across languages. The number of Wikipedia language editions covering each subject helped flag gaps within each field. Pageviews on Korean and Japanese Wikipedia highlighted locally important topics covered in few other languages.
+- **Organizations.** Laws and announcements from public agencies and companies helped verify name changes, mergers, and closures. Former names point to the updated entries.
+- **Places and statistics.** Population figures came from sources such as the U.S. Census Bureau, Japan's e-Stat, and Korea's resident registration statistics. The review also covered Japanese municipal mergers. Population figures include their reference year.
+- **Field overviews.** The *Britannica Propædia* and [*Gakumon no Shikumi Jiten*](https://ci.nii.ac.jp/ncid/BB21129196) (学問のしくみ事典, ISBN 978-4-534-05368-8) guided the organization of academic fields. Article outlines from the *Britannica Macropædia* (15th edition) helped identify gaps in the arts, literature, religion, law, education, technology, and industry.
+- **Intellectual history.** Peter Watson's *Ideas* and *The Modern Mind* helped identify missing subjects and entries that needed fuller treatment.
+- **Thinkers.** Four Korean guides to modern thinkers helped identify missing biographies: *103-in-ui Hyeondae Sasang* (103인의 현대사상, Minumsa, 2003, ISBN 978-89-374-2298-0), *Widaehan Asia* (위대한 아시아, Hwanggeumgaji, 2003, ISBN 978-89-8273-464-9), Kim Sang-hwan (ed.), *Segye Jisigin Jido* (세계 지식인 지도, Sancheoreom, 2002, ISBN 978-89-90062-00-0), and Choi Seong-il, *Chaek-euro Mannaneun Sasangga-deul* (책으로 만나는 사상가들, Korea Publishing Marketing Institute, 2011, ISBN 978-89-89420-70-5). Three more Korean books were also checked: Nam Gyeong-tae, *Hannune Ingneun Hyeondae Cheolhak* (한눈에 읽는 현대 철학, Humanist, 2012, ISBN 978-89-5862-498-1); *20segi Sasang Jido* (20세기 사상 지도, Bookie, 2012, ISBN 978-89-6051-245-0); and Kim Hwan-seok et al., *21segi Sasang-ui Choejeonseon* (21세기 사상의 최전선, Iseonggwa Gamseong, 2020, ISBN 979-11-5869-537-8). Japanese guides included *20 Seiki Shisōka Jiten* (20世紀思想家事典, Seishin Shobō, 2001, ISBN 4-414-01101-9), a translation of *Thinkers of the Twentieth Century* (Macmillan, 1983). Others were *Oboete Okitai Hito to Shisō 100-nin* (覚えておきたい 人と思想100人, Shimizu Shoin, 2014, ISBN 978-4-389-50039-9) and Ogawa Hitoshi's *Imakoso Shiritai Nihon no Shisōka 25-nin* (いまこそ知りたい日本の思想家25人, Kadokawa, 2017, ISBN 978-4-04-400234-3). McKenzie Wark's *General Intellects: Twenty-One Thinkers for the 21st Century* (Verso, 2017, ISBN 978-1-78478-571-6) covered recent thinkers. Being listed in a book did not by itself justify an entry. A person was added only when they had a lasting influence on their field.
+- **Korean history.** The textbook glossary on the National Institute of Korean History's [Uri Yeoksa Net](https://contents.history.go.kr/front/tg/list.do?treeId=0100) (우리역사넷) helped identify missing terms in Korean history.
+- **Mathematics.** The contents of *The Princeton Companion to Mathematics* and *The Princeton Companion to Applied Mathematics* guided the review of pure and applied mathematics. Other references included Ian Stewart's *In Pursuit of the Unknown: 17 Equations That Changed the World* and the Millennium Prize Problems.
+- **Science and engineering.** Textbook and course outlines guided the choice of topics and formulas. Sources included OpenStax [*Chemistry 2e*](https://openstax.org/details/books/chemistry-2e) and [*Biology 2e*](https://openstax.org/details/books/biology-2e), *Campbell Biology*, Halliday's *Fundamentals of Physics*, Kreyszig's *Advanced Engineering Mathematics*, and MIT OpenCourseWare courses 18.02 (multivariable calculus), 18.03 (differential equations), and 18.06 (linear algebra).
+- **Names and wording.** Foreign names followed the National Institute of Korean Language's transliteration rules and the Japanese Agency for Cultural Affairs' [1991 notice on loanword spelling](https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/gairai/index.html). Where the context was clear, the country name replaced *JoongAng*'s “our country” (우리나라).
+- **Figures and maps.** Diagrams of vehicles, ships, machinery, and manufacturing processes drew on article facts and technical standards. Maps of administrative divisions and major cities used [Natural Earth](https://www.naturalearthdata.com/) data, with some boundaries from geoBoundaries.
+- **Picture plates.** Photographs from Wikimedia Commons illustrate art, animals, plants, World Heritage sites, and natural landscapes. See [image sources and licenses](copyright.md#7-images-and-figures).
 
 ### Revision policy
 
@@ -141,9 +155,9 @@ Regular population updates focus on places with at least 250,000 residents, with
 
 ### Birth and death years
 
-The Korean edition prints a person's birth and death years after the headword. A review of 29,633 biographies increased the number with both years confirmed from 15,319 to 21,961. The remaining entries carry a single year, an estimate, an unknown marker, or a disputed marker.
+The Korean and Multilingual editions print the same birth and death years after a person's headword. A review of 29,633 biographies increased the number with both years confirmed from 15,319 to 21,961. The remaining entries carry a single year or mark an unconfirmed year with `?`.
 
-- Korean biographies use the [Encyclopedia of Korean Culture](https://encykorea.aks.ac.kr/) first; other biographies use matching Wikipedia articles.
+- Korean biographies use the [Encyclopedia of Korean Culture](https://encykorea.aks.ac.kr/) first, Japanese biographies use Japanese Wikipedia first, and other biographies use the matching English Wikipedia article.
 - A year was added only when the source text explicitly confirmed it for that person; a matching name alone was never treated as sufficient.
-- Uncertain dates remain marked as estimates, and a missing death year does not imply that the person is still living.
+- An estimated year takes `?` after it, as in `(1470?~1506)`, and an unknown year is written `?`. No edition uses `c.` or similar words. Every language uses `~` as the separator: `(1927~2019)`, `(1945~)`, `(?~1362)`. BC dates use the form `(63 BC ~ AD 14)`. A missing death year does not imply that the person is still living.
 - Entries covering multiple people, such as a family, carry no lifespan years.
