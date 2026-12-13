@@ -8,11 +8,11 @@ The Cosmopedia Public Edition is a concise encyclopedia based primarily on **Wik
 
 ## 1. Why We Consider the Public Edition Safe to Publish
 
-Copyright protects creative expression and structure, not the underlying facts. The public edition applies the following measures to all 210,481 entries to reduce copyright risk:
+Copyright protects creative expression and structure, not the underlying facts. The public edition applies the following measures to every entry to reduce copyright risk:
 
 - **Wikipedia as the primary source**: Wikipedia (CC BY-SA 4.0) serves as the primary source, and prose from existing reference encyclopedias is not used.
-- **Full-corpus similarity screening**: All 210,481 entries across seven modules, covering both the Multilingual and Korean editions, pass the text-overlap thresholds and cross-language literal-translation checks described in Section 4. There are zero failures.
-- **Non-text elements cleared**: Copyrighted images from reference encyclopedias are omitted; the only figures are diagrams the project drew itself as SVG (Section 7), and every PDF font is an open-source font licensed under SIL OFL 1.1.
+- **Full-corpus similarity screening**: Every entry in the seven modules of the Multilingual and Korean editions is screened with the text-overlap thresholds and cross-language literal-translation checks described in Section 4.
+- **Non-text elements cleared**: Images from the reference encyclopedias are not used. The figures are diagrams the project drew itself, and the picture plates use freely licensed photographs (Section 7). Every PDF font is an open-source font licensed under SIL OFL 1.1.
 
 ---
 
@@ -21,11 +21,11 @@ Copyright protects creative expression and structure, not the underlying facts. 
 The Cosmopedia Public Edition does not summarize a single reference work. It brings together original editorial design, writing, and translation:
 
 - **Cross-lingual synthesis and modular design**: Headwords from four reference encyclopedias in English, Japanese, and Korean were matched across languages. They were then reorganized into four standalone modules: **World** (global topics) and three **Region** modules (**United States**, **Japan**, and **Korea**).
-- **New articles and modern updates**: To cover developments from 1995 to 2026, after the reference editions' coverage ended, **2,285 new entries** were written and **39,519 entries** were updated using official statistics, yearbooks, and Wikipedia.
+- **New articles and modern updates**: To cover developments after the reference editions were published, new entries were written and existing entries were updated using official statistics, yearbooks, and Wikipedia.
 - **Original rewriting and Korean Edition**: Original-language entries were rewritten from scratch, and the World, United States, and Japan modules were translated to create an independent **Korean Edition**.
 - **Authority control, indexing, and typography**: Authority control links headwords, native names, and aliases across three languages and was built primarily using **Wikidata**. The edition also has unified indexes for each module, standardized Korean transliterations, and a custom three-column layout.
 
-Under U.S. copyright law (17 U.S.C. §§ 101, 103) and Korean copyright law (Article 6), copyright protects independent written expression. It also protects original compilations when the **selection and arrangement** of material reflect creative judgment. Only two PDFs are published: `Cosmopedia_Multilingual_Edition.pdf` and `Cosmopedia_Korean_Edition.pdf`. The software and typesetting code used to build them are not published.
+Under U.S. copyright law (17 U.S.C. §§ 101, 103) and Korean copyright law (Article 6), copyright protects independent written expression. It also protects original compilations when the **selection and arrangement** of material reflect creative judgment.
 
 ---
 
@@ -110,11 +110,11 @@ Keep every fact; add nothing. Each article starts with an "ID:" line. Reply with
 
 ## 7. Images and Figures
 
-The article text contains no photographs. Reliably matching a photograph to the exact subject of each of 114,000 articles is too difficult, especially for people or places that share a name.
+The article text contains no photographs. Reliably matching a photograph to the exact subject of every article is too difficult, especially for people or places that share a name.
 
 Pictures appear in two forms:
 
-- **Picture plates**: The World module ends with 20 pages of plates, before its cross-references. They contain 1,261 small photographs in five subjects: art of the world (554), animals (197), plants (158), World Heritage cultural sites (177), and natural sites and landscapes (175). Each picture is numbered. A legend beneath the pictures gives each subject's name and country; `*` marks a subject with its own article. The photographs come from Wikimedia Commons. Every file's licence was checked: public domain or CC0 (575), CC BY-SA (532), CC BY (144), and other free licences (10). GFDL-only files are excluded. A work of art is used only if the work itself is out of copyright: it was made before 1900, or its artist died before 1956. Photo credits (file, author, licence) appear in a separate document, not in the books.
+- **Picture plates**: The World module ends with picture plates, before its cross-references. Small photographs show five subjects: art of the world, animals, plants, World Heritage cultural sites, and natural sites and landscapes. Each picture is numbered. A legend beneath the pictures gives each subject's name and country; `*` marks a subject with its own article. The photographs come from Wikimedia Commons, and every file's licence was checked: public domain, CC0, CC BY-SA, CC BY, or another free licence. GFDL-only files are excluded. A work of art is used only if the work itself is out of copyright: it was made before 1900, or its artist died before 1956. Photo credits (file, author, licence) appear in a separate document, not in the books.
 
 **Figures drawn for this project**
 
@@ -129,18 +129,18 @@ Pictures appear in two forms:
 
 Every font embedded in the public edition PDFs is an open-source font licensed under the **SIL Open Font License 1.1 (OFL)**:
 
-- **English body and headwords**: Liberation Serif, Liberation Sans Bold, Noto Sans Bold
+- **English body and headwords**: STIX Two Text, Liberation Serif (characters STIX lacks), Liberation Sans Bold, Noto Sans Bold
 - **Korean and Japanese**: Noto Serif KR/JP, Noto Sans KR/JP
-- **Multilingual scripts, symbols, and extended CJK**: Noto Sans and Noto Serif families (Hebrew, Arabic, Devanagari, Sinhala, Thai, Tibetan, Simplified Chinese), Noto Sans Math (mathematical symbols), Noto Sans Symbols / Symbols 2, and HanaMinB (CJK Extension B)
+- **Multilingual scripts, symbols, and extended CJK**: Noto Sans and Noto Serif families (Hebrew, Arabic, Devanagari, Sinhala, Thai, Tibetan, Simplified Chinese), STIX Two Math and Noto Sans Math (mathematical symbols), Noto Sans Symbols / Symbols 2, and HanaMinB (CJK Extension B)
 
 ---
 
 ## 9. Published Editions and Primary Source License
 
-Only the following two PDFs are published:
+The public edition comes in two editions, each with the World, Japan, Korea, and United States modules:
 
-- **Multilingual Edition** (`Cosmopedia_Multilingual_Edition.pdf`, 4,167 pages): World (2,954 pp.), Japan (534 pp.), Korea (396 pp.), United States (278 pp.)
-- **Korean Edition** (`Cosmopedia_Korean_Edition.pdf`, 3,758 pages): World (2,579 pp.), Japan (531 pp.), Korea (396 pp.), United States (247 pp.)
+- **Multilingual Edition** (`Cosmopedia_Multilingual_Edition.pdf`): each module in its original language
+- **Korean Edition** (`Cosmopedia_Korean_Edition.pdf`): every module in Korean
 
 ### About Wikipedia's CC BY-SA 4.0 License
 
