@@ -10,8 +10,8 @@ See the [Preface](docs/preface.md), [Copyright](docs/copyright.md) guide, [How t
 
 - **Four standalone volumes**: World covers global topics; the Region modules cover the United States, Japan, and Korea.
 - **Overview articles**: Field surveys, key-concept tables, world-history timelines, and lists of rulers and leaders help readers explore unfamiliar subjects. 
-- **114,905 articles**. Headword matches can overlap: `B` (Britannica Concise) 24,781; `C` (Columbia) 44,408; `M` (MyPedia) 53,396; `J` (JoongAng) 44,164. These counts show whether an identical or similar headword appears in each encyclopedia. Separate marks identify `w` (Wikipedia additions) 11,247 and `U` (yearbook and official-statistics updates) 1,959.
-- **Two editions**: Multilingual (4,426 pages) keeps each module's language; Korean (3,862 pages) translates World, United States, and Japan into Korean.
+- **114,267 articles**. Headword matches can overlap: `B` (Britannica Concise) 24,763; `C` (Columbia) 44,356; `M` (MyPedia) 53,299; `J` (JoongAng) 44,065. These counts show whether an identical or similar headword appears in each encyclopedia. `w` marks the 3,055 new headwords added for this edition from Wikipedia and [supplementary sources](docs/build.md#supplementary-sources). Separately, 11,243 articles were expanded with Wikipedia material and 1,959 updated from yearbooks and official statistics; these updates carry no mark.
+- **Two editions**: Multilingual (4,403 pages) keeps each module's language; Korean (3,849 pages) translates World, United States, and Japan into Korean.
 - Pages are 241.4 × 312.4 mm with three columns.
 
 ## Why a concise encyclopedia
@@ -25,13 +25,13 @@ Region covers the United States, Japan and Korea modules.
 
 | Module | What it holds | Entries | New<br>Updated | Words (Multilingual)<br>(Korean) | Pages (Multilingual)<br>(Korean) |
 |--------|---------------|--------:|--------------:|----------------------------------:|----------------------------------:|
-| World | Topics of worldwide interest<br>English | 72,641 | 2,914<br>57,108 | 6,951,935<br>4,436,690 | 3,189<br>2,668 |
-| Korea | Topics about Korea<br>Korean | 17,449 | 443<br>4,856 | 665,252<br>665,252 | 402<br>402 |
-| Japan | Topics about Japan<br>Japanese | 18,382 | 238<br>11,855 | 820,214<br>903,227 | 534<br>533 |
-| United States | Topics about the United States<br>English | 6,433 | 122<br>5,698 | 663,592<br>418,068 | 290<br>248 |
-| **Total per edition** | | **114,905** | **3,717<br>79,517** | **9,100,993<br>6,423,237** | **4,426<br>3,862** |
+| World | Topics of worldwide interest<br>English | 72,326 | 2,895<br>35,114 | 6,948,952<br>4,433,796 | 3,177<br>2,663 |
+| Korea | Topics about Korea<br>Korean | 17,316 | 426<br>2,086 | 660,747<br>660,747 | 399<br>399 |
+| Japan | Topics about Japan<br>Japanese | 18,211 | 228<br>9,913 | 817,978<br>900,765 | 528<br>530 |
+| United States | Topics about the United States<br>English | 6,414 | 117<br>3,648 | 660,555<br>416,322 | 288<br>246 |
+| **Total per edition** | | **114,267** | **3,666<br>50,761** | **9,088,232<br>6,411,630** | **4,403<br>3,849** |
 
-**New** counts articles added since the first build. **Updated** counts earlier articles that changed in either language, including edits to text, headwords, dates, or module assignment, not only factual updates.
+**New** counts articles added since the first build. **Updated** counts, once each, the earlier articles that changed in either language after the first public edition of 5 December 2026. Changes include edits to text, headwords, other names and dates, not only factual updates.
 
 ## Subject shares
 
